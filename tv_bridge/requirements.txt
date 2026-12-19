@@ -1,0 +1,5 @@
+pywebostv
+
+# Optional — only if you want the webcam answer-readback (fragile by nature):
+#   opencv-python
+#   pytesseract        (also run: sudo apt install tesseract-ocr)

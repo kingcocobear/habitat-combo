@@ -1,0 +1,6 @@
+# never commit the token, the generated config, or the visit logs / captures
+config.json
+*.jsonl
+last_capture.png
+__pycache__/
+*.pyc
