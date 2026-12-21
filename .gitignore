@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
 bridge_state.json
+config.json
 *.jsonl
+last_capture.png
 demo.json
